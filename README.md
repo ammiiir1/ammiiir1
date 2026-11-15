@@ -39,7 +39,7 @@ Open to full-time, contract, and freelance opportunities.
 | Testing | Playwright · Jest · React Testing Library · Vitest · End-to-end Testing · Unit Testing |
 | Mobile & Desktop | Capacitor · React Native · Swift · SwiftUI |
 | Development Workflow | Agentic AI Development · Agentic Workflows · Front-End Development · Back-End Development · Full-Stack Development · CI/CD · Continuous Integration (CI) · Continuous Delivery (CD) · Git · Model Context Protocol (MCP) · GitHub Actions |
-| Platform & Tooling | Python · XAMPP · Technical Support · Computer Networking · Software Troubleshooting · Windows · Linux · macOS · Computer Hardware · Network Switches · Computer Repair · Computer Hardware Troubleshooting · Tree-sitter · AST Parsing · CLI Development |
+| Platform & Tooling | Python · XAMPP · Technical Support · Computer Networking · Software Troubleshooting · Windows · Linux · macOS · Computer Hardware · Network Switches · Computer Repair · Computer Hardware Troubleshooting · Tree-sitter · AST Parsing · CLI Development · OpenCode Plugin SDK |
 
 ## Engineering Profile
 
@@ -103,6 +103,7 @@ More recently, I have incorporated agentic development into that engineering pro
 - 📱 [genQ](src/projects/genq/README.md) — native iOS QR code generator with a custom UI/UX focus (in development)
 - 🔍 [Lyra CodeVision (LyraCV)](src/projects/lyra-codevision/README.md) — fully offline, local-first repository intelligence system for AI coding agents
 - ⛽ [Roling Racer](src/projects/roling-racer/README.md) — bilingual static marketing website for a racing-fuel brand ([rolingracer.ir](https://rolingracer.ir/en))
+- ⚙️ [OpenCode Profile Switcher](src/projects/opencode-profile-switcher/README.md) — OpenCode V2 plugin that switches a whole workflow's model setup between saved profiles
 
 **Danak Corporation** (2018 – 2021)
 

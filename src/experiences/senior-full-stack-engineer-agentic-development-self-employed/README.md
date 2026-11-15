@@ -41,3 +41,4 @@ Freelance full-stack development, planning spec-first and running my own agentic
 - [genQ](../../projects/genq/README.md) — current native iOS project
 - [Lyra CodeVision (LyraCV)](../../projects/lyra-codevision/README.md) — fully offline, local-first repository intelligence system for AI coding agents
 - [Roling Racer](../../projects/roling-racer/README.md) — bilingual static marketing website for a racing-fuel brand
+- [OpenCode Profile Switcher](../../projects/opencode-profile-switcher/README.md) — OpenCode V2 plugin that switches a whole workflow's model setup between saved profiles
