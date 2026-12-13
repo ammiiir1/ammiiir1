@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=ammiiir1&label=Profile%20views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/badge/Available-Immediately-brightgreen" />
+<img src="https://img.shields.io/badge/Open%20to-Work-brightgreen" />
 <img src="https://img.shields.io/badge/Romanian%20Work%20Permit-No%20Sponsorship%20Needed-blue" />
 </p>
 
@@ -14,7 +14,7 @@ My primary stack includes TypeScript, React, Next.js, Vue.js, Nuxt, and Node.js.
 
 I've built booking platforms, ERP systems, and payment integrations, and led frontend and full-stack engineering teams, including serving as CTO.
 
-Through LyraLabs, my independent software lab, I'm exploring systems programming, code intelligence, and AI-assisted software engineering.
+Through [LyraLabs](https://lyralabs.space), my independent software lab, I'm exploring systems programming, code intelligence, and AI-assisted software engineering.
 
 My current work includes:
 
@@ -31,28 +31,28 @@ Open to full-time, contract, and freelance opportunities.
 
 [![Vue](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)](#) [![Nuxt](https://img.shields.io/badge/Nuxt.js-00DC82?logo=nuxt&logoColor=white)](#) [![React](https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=black)](#) [![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)](#) [![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)](#) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](#) [![MongoDB](https://img.shields.io/badge/MongoDB-472A6A?logo=mongodb&logoColor=white)](#) [![GSAP](https://img.shields.io/badge/GSAP-0AE448?logo=gsap&logoColor=white)](#)
 
-**Complete Technical Skills**
+**Technical Skills**
 
 | Area | Technologies |
 |---|---|
-| Frontend | React.js · Vue.js · Next.js · Nuxt.js · Nuxt3 · Vue3 · TypeScript · JavaScript · HTML · SCSS · Tailwind CSS · Bootstrap · jQuery · Element UI |
+| Frontend | React.js · Vue.js · Next.js · Nuxt · TypeScript · JavaScript · HTML · SCSS · Tailwind CSS · Bootstrap · jQuery · Element UI |
 | Rendering & Web Architecture | SPA · SSG · CSR · SSR · PWA · I18n |
-| Backend & APIs | Node.js · Express.js · REST APIs · GraphQL · Socket.io · WebSocket · Stripe · PHP (Laravel) · PHP · Web Scraping · HTTP |
+| Backend & APIs | Node.js · Express.js · REST APIs · GraphQL · Socket.io · WebSocket · Stripe · PHP (Laravel) · Web Scraping · HTTP |
 | Data | MongoDB · Mongoose.js · Firebase · MySQL · SQLite · FTS5 · sqlite-vec · FastEmbed · ONNX Runtime · BGE-small-en-v1.5 |
-| State Management | React Context · Zustand · ReduxTK · Redux · Vuex · Pinia |
+| State Management | React Context · Zustand · Redux Toolkit · Redux · Vuex · Pinia |
 | Motion & 3D | GSAP · Motion · Three.js · React Three Fiber · WebGL |
 | Testing | Playwright · Jest · React Testing Library · Vitest · End-to-end Testing · Unit Testing |
 | Mobile & Desktop | Capacitor · React Native · Swift · SwiftUI |
-| Development Workflow | Agentic AI Development · Agentic Workflows · Front-End Development · Back-End Development · Full-Stack Development · CI/CD · Continuous Integration (CI) · Continuous Delivery (CD) · Git · Model Context Protocol (MCP) · GitHub Actions |
-| Platform & Tooling | Python · XAMPP · Technical Support · Computer Networking · Software Troubleshooting · Windows · Linux · macOS · Computer Hardware · Network Switches · Computer Repair · Computer Hardware Troubleshooting · Rust · Tokio · Axum · Tree-sitter · AST Parsing · CLI Development · OpenCode Plugin SDK |
+| Systems & Developer Tools | Rust · Tokio · Axum · Tree-sitter · AST parsing · Code intelligence · CLI development · Model Context Protocol (MCP) · OpenCode Plugin SDK |
+| Workflow & Platforms | Git · GitHub Actions · CI/CD · Agentic workflows · Linux · macOS · Windows |
 
 ## Engineering Profile
 
-My background is strongest where frontend complexity meets broader system design. I have owned production applications end to end, led frontend architecture across teams, and worked on products where the browser handled far more than presentation, including real-time booking data, payment flows, operational tooling, and domain-specific engineering calculations.
+At Tadilo, I redesigned flight search so users could see results as each provider responded over WebSocket. I processed results in batches to keep the interface responsive on searches with more than 500 flights.
 
-Over the years, that work has ranged from building full-stack business systems independently to solving performance and SSR issues in large booking platforms, integrating web applications with existing internal software, and creating motion-heavy and real-time 3D experiences.
+At LyraLabs, I build tools that help coding agents trace dependencies and identify which parts of a codebase a change could affect.
 
-More recently, I have incorporated agentic development into that engineering process. I build my own workflows and work spec-first, using coding agents for implementation and review while keeping architecture, technical direction, and final decisions under my control.
+I write specs before implementation and review agent-generated changes against them.
 
 ## 🚀 Selected Projects
 
