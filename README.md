@@ -1,22 +1,27 @@
-<h1 align="center">Senior Full-Stack Engineer | AI-Assisted & Agentic Development | React/Next · Vue/Nuxt · Node.js</h1>
+<h1 align="center">Senior Full-Stack Engineer | TypeScript · React · Next.js · Vue.js · Nuxt · Node.js</h1>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=ammiiir1&label=Profile%20views&color=0e75b6&style=flat" />
 <img src="https://img.shields.io/badge/Available-Immediately-brightgreen" />
-<img src="https://img.shields.io/badge/EU%20Work%20Permit-No%20Sponsorship%20Needed-blue" />
+<img src="https://img.shields.io/badge/Romanian%20Work%20Permit-No%20Sponsorship%20Needed-blue" />
 </p>
 
 ## 🧠 About Me
 
-Building and shipping production web applications across the full stack since 2017, working with Vue/Nuxt, React/Next.js, and Node.js.
+Senior Full-Stack Engineer with 8+ years of experience building and shipping production web applications since 2017.
 
-I started coding long before AI tooling became part of the workflow, which gave me a strong foundation in understanding systems rather than just generating code. Today, I build and use my own agentic workflows and skills around how I actually work, using AI to move faster while keeping engineering quality, architecture, and technical decisions firmly in my hands.
+My primary stack includes TypeScript, React, Next.js, Vue.js, Nuxt, and Node.js. My engineering interests include software architecture, server-side rendering, performance optimization, real-time systems, and complex interactive interfaces.
 
-Strong focus on SSR, performance optimization, and animation-heavy interfaces with GSAP and Motion.
+I've built booking platforms, ERP systems, and payment integrations, and led frontend and full-stack engineering teams, including serving as CTO.
 
-Led frontend and full-stack teams, including a CTO role. Shipped products end to end, from booking and ERP platforms to payment integrations with Stripe, crypto, and a wide range of regional and bank-specific gateways.
+Through LyraLabs, my independent software lab, I'm exploring systems programming, code intelligence, and AI-assisted software engineering.
 
-Based in Bucharest 🇷🇴 with a valid work permit and no sponsorship required.
+My current work includes:
+
+- **Lyra CodeVision** — A local-first code intelligence engine built with Rust, Tree-sitter, SQLite, and local embeddings for AI coding agents.
+- **Agentic Development Workflows** — Custom agents, plugins, and engineering workflows for AI-assisted software development.
+
+Based in Bucharest, Romania 🇷🇴 | Valid Romanian work permit. No sponsorship required in Romania.
 
 Open to full-time, contract, and freelance opportunities.
 
@@ -32,14 +37,14 @@ Open to full-time, contract, and freelance opportunities.
 |---|---|
 | Frontend | React.js · Vue.js · Next.js · Nuxt.js · Nuxt3 · Vue3 · TypeScript · JavaScript · HTML · SCSS · Tailwind CSS · Bootstrap · jQuery · Element UI |
 | Rendering & Web Architecture | SPA · SSG · CSR · SSR · PWA · I18n |
-| Backend & APIs | Node.js · Express.js · REST APIs · GraphQL · Socket.io · WebSocket · Stripe · PHP (Laravel) · PHP · Web Scraping · Rust · Tokio · Axum · HTTP |
+| Backend & APIs | Node.js · Express.js · REST APIs · GraphQL · Socket.io · WebSocket · Stripe · PHP (Laravel) · PHP · Web Scraping · HTTP |
 | Data | MongoDB · Mongoose.js · Firebase · MySQL · SQLite · FTS5 · sqlite-vec · FastEmbed · ONNX Runtime · BGE-small-en-v1.5 |
 | State Management | React Context · Zustand · ReduxTK · Redux · Vuex · Pinia |
 | Motion & 3D | GSAP · Motion · Three.js · React Three Fiber · WebGL |
 | Testing | Playwright · Jest · React Testing Library · Vitest · End-to-end Testing · Unit Testing |
 | Mobile & Desktop | Capacitor · React Native · Swift · SwiftUI |
 | Development Workflow | Agentic AI Development · Agentic Workflows · Front-End Development · Back-End Development · Full-Stack Development · CI/CD · Continuous Integration (CI) · Continuous Delivery (CD) · Git · Model Context Protocol (MCP) · GitHub Actions |
-| Platform & Tooling | Python · XAMPP · Technical Support · Computer Networking · Software Troubleshooting · Windows · Linux · macOS · Computer Hardware · Network Switches · Computer Repair · Computer Hardware Troubleshooting · Tree-sitter · AST Parsing · CLI Development · OpenCode Plugin SDK |
+| Platform & Tooling | Python · XAMPP · Technical Support · Computer Networking · Software Troubleshooting · Windows · Linux · macOS · Computer Hardware · Network Switches · Computer Repair · Computer Hardware Troubleshooting · Rust · Tokio · Axum · Tree-sitter · AST Parsing · CLI Development · OpenCode Plugin SDK |
 
 ## Engineering Profile
 
