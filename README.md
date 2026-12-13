@@ -81,6 +81,14 @@ I write specs before implementation and review agent-generated changes against t
 
 ## 🧩 Projects
 
+**LyraLabs** (2026 – Present)
+
+- 🚀 [LyraLabs](src/projects/lyralabs/README.md) — personal brand and experimental web platform with cinematic Three.js experiences
+- 📱 [genQ](src/projects/genq/README.md) — native iOS QR code generator with a custom UI/UX focus (in development)
+- 🔍 [Lyra CodeVision (LyraCV)](src/projects/lyra-codevision/README.md) — fully offline, local-first repository intelligence system for AI coding agents
+- ⛽ [Roling Racer](src/projects/roling-racer/README.md) — bilingual static marketing website for a racing-fuel brand ([rolingracer.ir](https://rolingracer.ir/en))
+- ⚙️ [OpenCode Profile Switcher](src/projects/opencode-profile-switcher/README.md) — OpenCode V2 plugin that switches a whole workflow's model setup between saved profiles
+
 **MIROTECH GROUP** (2022 – 2025)
 
 - 🧭 [Booking System ERP](src/projects/booking-system-erp/README.md) — management system for booking projects (customers, staff, support team)
@@ -103,12 +111,7 @@ I write specs before implementation and review agent-generated changes against t
 
 **Personal**
 
-- 🚀 [LyraLabs](src/projects/lyralabs/README.md) — personal brand and experimental web platform with cinematic Three.js experiences
 - 🖥️ [Portfolio Website](src/projects/portfolio-website/README.md) — personal career and project presentation website
-- 📱 [genQ](src/projects/genq/README.md) — native iOS QR code generator with a custom UI/UX focus (in development)
-- 🔍 [Lyra CodeVision (LyraCV)](src/projects/lyra-codevision/README.md) — fully offline, local-first repository intelligence system for AI coding agents
-- ⛽ [Roling Racer](src/projects/roling-racer/README.md) — bilingual static marketing website for a racing-fuel brand ([rolingracer.ir](https://rolingracer.ir/en))
-- ⚙️ [OpenCode Profile Switcher](src/projects/opencode-profile-switcher/README.md) — OpenCode V2 plugin that switches a whole workflow's model setup between saved profiles
 
 **Danak Corporation** (2018 – 2021)
 
