@@ -44,4 +44,4 @@ Roling Racer is a racing-fuel and engine-fluids brand (seven products: racing fu
 
 ## Related Experience
 
-- [Senior Full-Stack Engineer (Agentic Development) @ Self-Employed / Freelance](../../experiences/senior-full-stack-engineer-agentic-development-self-employed/README.md)
+- [Senior Full-Stack Engineer @ LyraLabs](../../experiences/senior-full-stack-engineer-lyralabs/README.md)

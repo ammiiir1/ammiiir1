@@ -50,4 +50,4 @@ Switching updates the active session, applies agent settings, keeps the TUI and 
 
 ## Related Experience
 
-- [Senior Full-Stack Engineer (Agentic Development) @ Self-Employed / Freelance](../../experiences/senior-full-stack-engineer-agentic-development-self-employed/README.md)
+- [Senior Full-Stack Engineer @ LyraLabs](../../experiences/senior-full-stack-engineer-lyralabs/README.md)

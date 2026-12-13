@@ -62,4 +62,4 @@ LyraCV is designed to complement existing coding agents rather than replace them
 
 ## Related Experience
 
-- [Senior Full-Stack Engineer (Agentic Development) @ Self-Employed / Freelance](../../experiences/senior-full-stack-engineer-agentic-development-self-employed/README.md)
+- [Senior Full-Stack Engineer @ LyraLabs](../../experiences/senior-full-stack-engineer-lyralabs/README.md)

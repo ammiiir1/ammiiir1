@@ -43,4 +43,4 @@ The project combines a modern React/Next.js architecture with real-time 3D graph
 
 ## Related Experience
 
-- [Senior Full-Stack Engineer (Agentic Development) @ Self-Employed / Freelance](../../experiences/senior-full-stack-engineer-agentic-development-self-employed/README.md)
+- [Senior Full-Stack Engineer @ LyraLabs](../../experiences/senior-full-stack-engineer-lyralabs/README.md)
