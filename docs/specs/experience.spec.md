@@ -52,8 +52,8 @@ Use this template as the skeleton for every new experience record. Required fiel
 
 | Field | Rule |
 |---|---|
-| **Role / Title** | The heading `# <Role / Title> @ <Organization>`. For freelance/self-employed periods, use the professional role as title (e.g. `Senior Full-Stack Engineer (Agentic Development)`) with `Self-Employed / Freelance` as organization. |
-| **Organization** | Part of the heading. For freelance/self-employed, `Self-Employed / Freelance`. |
+| **Role / Title** | The heading `# <Role / Title> @ <Organization>`. For freelance/self-employed periods, use the professional role as title (e.g. `# Senior Full-Stack Engineer @ LyraLabs`). |
+| **Organization** | Part of the heading. Independent professional work carried out under an established personal brand may use the brand name as organization with `Self-employed` as employment type. Use `Self-Employed / Freelance` for unbranded freelance/self-employed periods. |
 | **Start date** | In the `Period:` line, `YYYY-MM` or `YYYY` when the month is unknown — as much precision as is actually known. `Present` for current roles. |
 
 ### Optional
